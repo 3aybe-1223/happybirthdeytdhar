@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday Zyrille!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <h1 id="title">🎉 HAPPY BIRTHDAY ATEH DHAR 🎉</h1>
+    <button id="startBtn" class="btn">Click here to see the surprise</button>
+
+    <section id="scene" class="hidden" aria-live="polite">
+      <div id="cakeWrap" class="cake-wrap" aria-hidden="true">
+        <!-- Bottom (largest) -->
+        <div class="cake-layer bottom layer" data-layer="1">
+          <div class="layer-side"></div>
+          <div class="icing"></div>
+        </div>
+
+        <!-- Middle -->
+        <div class="cake-layer middle layer" data-layer="2">
+          <div class="layer-side"></div>
+          <div class="icing"></div>
+        </div>
+
+        <!-- Top (smallest) with toppings -->
+        <div class="cake-layer top layer" data-layer="3">
+          <div class="layer-side"></div>
+          <div class="icing">
+            <div class="sprinkles"></div>
+            <div class="cherry-dot"></div>
+          </div>
+
+          <!-- candle sits above top layer -->
+          <div id="candle" class="candle hidden">
+            <div id="wax" class="wax"></div>
+            <div id="flame" class="flame" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <p id="wishText" class="hint hidden">Make your wish and blow the candle ateh 🎂</p>
+
+      <div id="blowControls" class="hidden">
+        <button id="enableMic" class="btn small">Enable Mic</button>
+        <button id="tapBlow" class="btn small muted">Tap to Blow</button>
+      </div>
+    </section>
+
+    <div id="confettiLayer" class="confetti-layer hidden" aria-hidden="true"></div>
+
+    <h2 id="finalText" class="final hidden">✨ Enjoy! New MAJOR unlock ;D sorry sa candle nabali:D ✨</h2>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
